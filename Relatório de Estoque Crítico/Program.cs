@@ -1,0 +1,20 @@
+﻿string nomeProduto;
+int quantidade;
+
+for (int i = 1; i <= 8; i++)
+{
+    Console.WriteLine("Produto:");
+
+    Console.Write("Nome do produto: ");
+    nomeProduto = Console.ReadLine();
+
+    Console.Write("Quantidade em estoque: ");
+    quantidade = int.Parse(Console.ReadLine());
+
+    if (quantidade < 5)
+    {
+        Console.WriteLine($"O produto {nomeProduto} está com estoque crítico!");
+    }
+}
+
+Console.WriteLine("Verificação de estoque concluída.");

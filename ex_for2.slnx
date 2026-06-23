@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="Análise de Consumo de Energia Elétrica/Análise de Consumo de Energia Elétrica.csproj" Id="1ac2d045-2238-4861-80d6-06212484ae0d" />
+  <Project Path="Cálculo de Desconto Progressivo em Lote de compras/Cálculo de Desconto Progressivo em Lote de compras.csproj" Id="9b9904a1-ffd8-4a7d-9220-b587715922fc" />
+  <Project Path="Divisão de Despesas de Viagem Corporativa/Divisão de Despesas de Viagem Corporativa.csproj" Id="f80dece3-d5c6-4761-8fe1-650886a9464a" />
+  <Project Path="ex1/Controle de Qualidade em Linha de Produção.csproj" />
+  <Project Path="ex2/Simulação de fundo de investimentos.csproj" />
+  <Project Path="Fechamento de Caixa de uma Loja/Fechamento de Caixa de uma Loja.csproj" Id="29d4a982-55d1-4966-a8e1-b8c353fc5056" />
+  <Project Path="Monitoramento de Sensor de Temperatura (IoT)/Monitoramento de Sensor de Temperatura (IoT).csproj" />
+  <Project Path="Relatório de Estoque Crítico/Relatório de Estoque Crítico.csproj" Id="422bab22-3165-48ee-a8c6-93decb295900" />
+  <Project Path="Sistema de Votação (Câmara de Vereadores)/Sistema de Votação (Câmara de Vereadores).csproj" Id="613cac15-9df2-49a8-b91c-8b6e19a947b3" />
+  <Project Path="Verificação de Acessos em Catraca de Academia/Verificação de Acessos em Catraca de Academia.csproj" Id="3868e838-2a10-4b9b-8ce4-fe8829dbe846" />
+</Solution>

@@ -1,0 +1,21 @@
+﻿double totalReembolsado = 0.0, totalDoBolso = 0.0,gasto;
+
+for (int i = 1; i <= 5; i++)
+{
+    Console.Write("Digite o gasto com refeições do consultor " + i + ": R$ ");
+    gasto = double.Parse(Console.ReadLine());
+
+    if (gasto <= 150.0)
+    {
+        totalReembolsado += gasto;
+    }
+    else
+    {
+        totalReembolsado += 150.0;
+        totalDoBolso += (gasto - 150.0);
+    }
+}
+
+Console.WriteLine("RELATÓRIO DE VIAGEM");
+Console.WriteLine("Total reembolsado pela empresa: R$ " + totalReembolsado);
+Console.WriteLine("Total pago do próprio bolso: R$ " + totalDoBolso);
